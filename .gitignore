@@ -4,3 +4,9 @@ build/
 .env
 .env.local
 .DS_Store
+
+# Pendo build tracking: generated runtime module and private build manifest
+.pendo-build/
+web/src/pendo-build.js
+# tsc -b writes this on every build; ignoring it keeps the next build's source snapshot clean
+*.tsbuildinfo
